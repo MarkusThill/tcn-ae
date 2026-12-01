@@ -62,7 +62,7 @@ dev = [
 ]
 docs = [
     # Alpha software: pin tightly, the docs CI job catches regressions.
-    "zensical>=0.0.52,<0.1",
+    "zensical>=0.0.52,<0.2",
     "mkdocstrings-python>=2.0",
 ]
 notebooks = ["nbmake>=1.5"]
